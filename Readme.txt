@@ -31,4 +31,43 @@ A student portal front end for checking **attendance, timetables, exams and resu
 | React version | React 18 (Create React App) |
 | Icons | Google Material Icons |
 
->
+> **Note:** this is a front-end project. Data is currently mock data in JavaScript; there is no backend or database yet.
+
+## Run it locally
+
+```bash
+git clone https://github.com/Yashika19-2004/College-Management-System.git
+cd College-Management-System
+```
+
+- **HTML version:** open `index.html` (landing page) or `Dashboard/index.html` (student dashboard) in a browser.
+- **React version:**
+  ```bash
+  cd collegeXreact/collegex
+  npm install
+  npm start
+  ```
+
+## Project structure
+
+```
+College-Management-System/
+├── index.html                # landing page
+├── Dashboard/                # student dashboard, timetable, exams
+├── result/                   # result lookup form
+├── previous/                 # previous question papers
+├── feed/                     # student feedback form
+├── assets/                   # landing page assets (Bootstrap)
+└── collegeXreact/collegex/   # React version (in progress)
+```
+
+## Roadmap
+
+- [ ] Finish the React version (Previous Questions page, theme toggle)
+- [ ] Node.js + Express API with MySQL or MongoDB
+- [ ] Login with separate Admin, Faculty and Student roles
+- [ ] Admin pages to add and edit attendance and marks
+
+## Author
+
+**Yashika Bagam** · [GitHub](https://github.com/Yashika19-2004)
